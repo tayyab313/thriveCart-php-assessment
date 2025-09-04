@@ -1,0 +1,22 @@
+# Composer dependencies
+/vendor/
+
+# PHPUnit caches
+.phpunit.result.cache
+.phpunit.cache
+
+# PHPStan cache
+.phpstan
+
+# IDE / Editor junk
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs / runtime
+*.log
